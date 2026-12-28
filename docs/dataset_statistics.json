@@ -1,0 +1,45 @@
+{
+  "records": 4872,
+  "fields": 13,
+  "matched_triplets": 1624,
+  "classes": {
+    "Human": 1624,
+    "AI_Generated": 1624,
+    "AI_Humanized": 1624
+  },
+  "topics": {
+    "Agriculture": 1002,
+    "AI": 996,
+    "Economy": 819,
+    "Medical": 1056,
+    "Psychology": 999
+  },
+  "model_cohorts": {
+    "OpenAI GPT-6.3-Astra, GPT-6.2-Sol, GPT-6.1-Terra, GPT-6-Luna": 1614,
+    "Gemini Neon": 1593,
+    "DeepSeek V4": 1665
+  },
+  "missing_by_field": {
+    "ID": 0,
+    "Topic": 0,
+    "sample_id": 0,
+    "abstract_fa": 0,
+    "article_title": 0,
+    "authors": 3,
+    "publication_year": 54,
+    "research_field": 219,
+    "source_pdf": 0,
+    "generation_model": 0,
+    "version_label": 0,
+    "Journal Name": 762,
+    "Conference or University Name": 2307
+  },
+  "whitespace_word_count": {
+    "mean": 224.382183908046,
+    "median": 217.0,
+    "min": 78,
+    "max": 894
+  },
+  "raw_duplicate_records": 0,
+  "normalized_duplicate_records": 0
+}
